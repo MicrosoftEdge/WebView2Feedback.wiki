@@ -1,1 +1,0 @@
-[WebResourceRequested API Review](https://github.com/MicrosoftEdge/WebViewFeedback/wiki/WebResourceRequested-API-Review-Spec)
