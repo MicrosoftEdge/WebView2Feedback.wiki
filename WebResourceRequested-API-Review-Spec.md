@@ -164,7 +164,6 @@ namespace Microsoft.Web.WebView2.Core
     {
         void Reset();
         KeyValuePair<string, string> Current;
-        KeyValuePair<string, string> GetCurrentHeader();
     }
 }
 ```
