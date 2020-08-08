@@ -182,6 +182,7 @@ namespace Microsoft.Web.WebView2.Core
     {
         public bool HasCurrentHeader;
         public bool MoveNext();
+        private void GetCurrentHeader(out string name, out string value);
     }
 
     public partial class CoreWebView2HttpRequestHeaders : IEnumerable
