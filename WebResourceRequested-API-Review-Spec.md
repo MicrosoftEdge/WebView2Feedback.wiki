@@ -150,11 +150,13 @@ HttpResponseHeaders.GetEnumerator => CoreWebView2HttpResponseHeaders.GetEnumerat
 ```c#
 namespace Microsoft.Web.WebView2.Core
 {
+    // Generated from COM, Please refer to COM documentation for details
     public partial class CoreWebView2Environment
     {
         public CoreWebView2WebResourceResponse CreateWebResourceResponse(Stream Content, int StatusCode, string ReasonPhrase, string Headers);
     }
-
+    
+    // Generated from COM, Please refer to COM documentation for details
     public partial class CoreWebView2HttpResponseHeaders
     {
         public void AppendHeader(string name, string value);
@@ -164,6 +166,7 @@ namespace Microsoft.Web.WebView2.Core
         public CoreWebView2HttpHeadersCollectionIterator GetIterator();
     }
 
+    // Generated from COM, Please refer to COM documentation for details
     public partial class CoreWebView2HttpRequestHeaders
     {
         public void SetHeader(string name, string value);
@@ -174,6 +177,13 @@ namespace Microsoft.Web.WebView2.Core
         public CoreWebView2HttpHeadersCollectionIterator GetIterator();
     }
 
+    // Generated from COM, Please refer to COM documentation for details
+    public partial class CoreWebView2HttpHeadersCollectionIterator
+    {
+        public bool HasCurrentHeader;
+        public bool MoveNext();
+    }
+
     public partial class CoreWebView2HttpRequestHeaders : IEnumerable
     {
         CoreWebView2HttpHeadersCollectionIterator GetEnumerator();
@@ -182,12 +192,6 @@ namespace Microsoft.Web.WebView2.Core
     public partial class CoreWebView2HttpResponseHeaders : IEnumerable
     {
         CoreWebView2HttpHeadersCollectionIterator GetEnumerator();
-    }
-
-    public partial class CoreWebView2HttpHeadersCollectionIterator
-    {
-        public bool HasCurrentHeader;
-        public bool MoveNext();
     }
 
     public partial class CoreWebView2HttpHeadersCollectionIterator : IEnumerator
