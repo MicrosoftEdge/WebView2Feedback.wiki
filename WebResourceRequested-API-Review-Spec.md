@@ -151,6 +151,24 @@ HttpResponseHeaders.GetEnumerator => CoreWebView2HttpResponseHeaders.GetEnumerat
 namespace Microsoft.Web.WebView2.Core
 {
     // Generated from COM, Please refer to COM documentation for details
+    public partial class CoreWebView2WebResourceRequest
+    {
+        public string Uri { get; set; };
+        public string Method { get; set; };
+        public Stream Content { get; set; };
+        public CoreWebView2HttpRequestHeaders Headers { get; };
+    }
+
+    // Generated from COM, Please refer to COM documentation for details
+    public partial class CoreWebView2WebResourceResponse
+    {
+        public Stream Content { get; set; };
+        public CoreWebView2HttpResponseHeaders Headers { get; };
+        public int StatusCode { get; set; };
+        public string ReasonPhrase { get; set; };
+    }
+
+    // Generated from COM, Please refer to COM documentation for details
     public partial class CoreWebView2Environment
     {
         public CoreWebView2WebResourceResponse CreateWebResourceResponse(Stream Content, int StatusCode, string ReasonPhrase, string Headers);
